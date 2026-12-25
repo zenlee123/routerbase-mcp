@@ -1,5 +1,7 @@
 # RouterBase MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zenlee123-routerbase-mcp-2a713b18/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zenlee123-routerbase-mcp-2a713b18)
+
 An MCP server for [routerbase](https://routerbase.com), the OpenAI-compatible API gateway for GPT, Claude, Gemini, and 200+ AI models.
 
 This package exposes RouterBase model discovery, model details, pricing lookup, quickstart guidance, and chat completions as Model Context Protocol tools.
